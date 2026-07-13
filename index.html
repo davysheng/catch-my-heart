@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Catch My Heart，一个简单的爱心点击小游戏。"
+    />
+    <title>Catch My Heart</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="game-card">
+      <header class="game-header">
+        <p class="eyebrow">MADE JUST FOR [她的昵称]</p>
+        <h1>Catch My Heart, lina</h1>
+        <p>在 30 秒内，看看你能抓住多少颗爱心。</p>
+      </header>
+
+      <section class="scoreboard" aria-label="游戏状态">
+        <p>剩余时间 <strong><span id="time">30</span> 秒</strong></p>
+        <p>当前分数 <strong id="score">0</strong></p>
+      </section>
+
+      <section id="gameArea" class="game-area" aria-label="游戏区域">
+        <button
+          id="heart"
+          class="heart"
+          type="button"
+          aria-label="抓住爱心"
+          hidden
+        >
+          <span aria-hidden="true">❤️</span>
+        </button>
+
+        <div id="startPanel" class="game-panel">
+          <p>准备好了吗？爱心会越来越快哦！</p>
+          <button id="startButton" class="primary-button" type="button">
+            开始游戏
+          </button>
+        </div>
+
+        <div id="resultPanel" class="game-panel" aria-live="polite" hidden>
+          <h2>游戏结束</h2>
+          <p>你抓住了 <strong id="finalScore">0</strong> 颗爱心！</p>
+          <p id="resultMessage" class="result-message"></p>
+          <button id="replayButton" class="primary-button" type="button">
+            再玩一次
+          </button>
+        </div>
+      </section>
+
+      <p class="game-tip">用鼠标、手指或键盘抓住爱心。</p>
+    </main>
+  </body>
+</html>
